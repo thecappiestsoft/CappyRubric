@@ -1,6 +1,6 @@
-# KapiRubric – kryteria i szybkie ocenianie prac
+# CappyRubric – kryteria i szybkie ocenianie prac
 
-**Aplikacja: https://app.cappysoft.pl/KapiRubric/**
+**Aplikacja: https://app.cappysoft.pl/CappyRubric/**
 
 Narzędzie dla nauczyciela. Wybierasz rubrykę, klikasz poziomy, a punkty, procent i ocena liczą się same. Każda osoba może dostać kartkę z kryteriami i komentarzem.
 

@@ -1,4 +1,4 @@
-/* KapiRubric – punkty, oceny, analiza klasy, tekst dla ucznia. Bez ekranu, działa też w Node. */
+/* CappyRubric – punkty, oceny, analiza klasy, tekst dla ucznia. Bez ekranu, działa też w Node. */
 (function (g) {
   'use strict';
   const R = g.RB = {}, e9 = 1e-9;
